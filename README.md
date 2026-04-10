@@ -1,6 +1,22 @@
-# Browser Automation MCP Skill
+# OpenClaw Skills Collection
 
-Chrome DevTools MCP 浏览器自动化技能，通过 MCP 协议实现完全的浏览器控制。
+🚀 一套完整的自动化技能集合，包含浏览器控制、钱包自动化、屏幕操作和空投薅羊毛。
+
+## 📦 包含技能
+
+### 1. Browser Automation MCP
+Chrome DevTools MCP 浏览器自动化，通过 MCP 协议实现完全的浏览器控制。
+
+### 2. Wallet Automation
+MetaMask 钱包自动化，自动连接 DApp、签名、交易确认。
+
+### 3. Screen Automation
+屏幕自动化，截图、AI识图、模拟鼠标键盘操作。
+
+### 4. Airdrop Farming
+空投自动化，发现、注册、交互空投项目，追踪收益。
+
+---
 
 ## 快速开始
 
